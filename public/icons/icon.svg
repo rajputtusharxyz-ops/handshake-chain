@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Handshake Chain">
+  <rect width="512" height="512" rx="112" fill="#171412" />
+  <rect x="28" y="28" width="456" height="456" rx="90" fill="none" stroke="#B87A24" stroke-width="6" stroke-opacity="0.45" />
+  <!-- Two linked medallions joined by a golden rope -->
+  <path d="M164 256 C210 212, 302 300, 348 256" fill="none" stroke="#E0A548" stroke-width="24" stroke-linecap="round" />
+  <path d="M164 256 C210 300, 302 212, 348 256" fill="none" stroke="#9C723B" stroke-width="14" stroke-linecap="round" stroke-dasharray="14 14" />
+  <circle cx="152" cy="256" r="68" fill="#F7F3EA" stroke="#E0A548" stroke-width="14" />
+  <circle cx="360" cy="256" r="68" fill="#F7F3EA" stroke="#E0A548" stroke-width="14" />
+  <text x="152" y="274" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="62" fill="#171412">A</text>
+  <text x="360" y="274" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="62" fill="#171412">B</text>
+</svg>

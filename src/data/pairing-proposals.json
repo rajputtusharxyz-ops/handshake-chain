@@ -1,0 +1,202 @@
+[
+  {
+    "id": "prop-01",
+    "person_a": "CarryMinati",
+    "person_b": "Donald Trump",
+    "explanation": "India's top roaster ending up one handshake away from Mar-a-Lago via global YouTube.",
+    "estimated_difficulty": "Medium",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible via CarryMinati -> MrBeast -> Elon Musk -> Donald Trump (can extend to 6+ via Indian creator/pop hops).",
+    "status": "pending"
+  },
+  {
+    "id": "prop-02",
+    "person_a": "Arpit Bala",
+    "person_b": "Taylor Swift",
+    "explanation": "Delhi livestream brainrot colliding with the Eras Tour industrial complex.",
+    "estimated_difficulty": "Hard",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Arpit Bala -> Samay Raina -> Bhuvan Bam -> Shah Rukh Khan -> Ed Sheeran -> Taylor Swift.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-03",
+    "person_a": "Puneet Superstar",
+    "person_b": "Elon Musk",
+    "explanation": "From toothpaste-on-face memes to Mars rockets.",
+    "estimated_difficulty": "Hard",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible via Salman Khan -> Shah Rukh Khan -> Ed Sheeran -> Taylor Swift -> Kanye West -> Elon Musk.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-04",
+    "person_a": "Vaibhav Sooryavanshi",
+    "person_b": "Kanye West",
+    "explanation": "A 14-year-old IPL opener linked to the Yeezus era.",
+    "estimated_difficulty": "Chaotic",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Vaibhav -> MS Dhoni -> Virat Kohli -> David Beckham -> Cristiano Ronaldo -> IShowSpeed -> Kai Cenat -> Kanye West.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-05",
+    "person_a": "Tanmay Bhat",
+    "person_b": "Lionel Messi",
+    "explanation": "Mumbai comedy writer room to Inter Miami's World Cup GOAT.",
+    "estimated_difficulty": "Medium",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible via Samay Raina -> Bhuvan Bam -> Shah Rukh Khan -> David Beckham -> Lionel Messi (or via Dhoni/Virat).",
+    "status": "pending"
+  },
+  {
+    "id": "prop-06",
+    "person_a": "MC Stan",
+    "person_b": "Mahatma Gandhi",
+    "explanation": "Pune underground rap traced back to the Sabarmati Ashram.",
+    "estimated_difficulty": "Unhinged",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: MC Stan -> Salman Khan -> Shah Rukh Khan -> Sachin Tendulkar -> Lata Mangeshkar -> Jawaharlal Nehru -> Mahatma Gandhi.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-07",
+    "person_a": "Johnny Sins",
+    "person_b": "Elon Musk",
+    "explanation": "Titu Talks couch to SpaceX launchpad.",
+    "estimated_difficulty": "Chaotic",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Johnny Sins -> Bhuvan Bam -> Shah Rukh Khan -> Ed Sheeran -> Taylor Swift -> Kanye West -> Elon Musk.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-08",
+    "person_a": "Raj Shamani",
+    "person_b": "Travis Scott",
+    "explanation": "Podcast hustle clips meeting Astroworld mosh pits.",
+    "estimated_difficulty": "Hard",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Raj Shamani -> MS Dhoni -> Virat Kohli -> David Beckham -> Cristiano Ronaldo -> IShowSpeed -> Kai Cenat -> Kanye West -> Travis Scott.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-09",
+    "person_a": "Ashish Chanchlani",
+    "person_b": "Cristiano Ronaldo",
+    "explanation": "Ulhasnagar sketch comedy to five Ballon d'Or trophies.",
+    "estimated_difficulty": "Medium",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Ashish -> Bhuvan Bam -> Samay Raina -> Magnus Carlsen -> Viswanathan Anand -> MS Dhoni -> Virat Kohli -> David Beckham -> Ronaldo.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-10",
+    "person_a": "Elvish Yadav",
+    "person_b": "Mahatma Gandhi",
+    "explanation": "Gurgaon vlogger energy colliding with nonviolent history.",
+    "estimated_difficulty": "Unhinged",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Elvish Yadav -> Salman Khan -> Shah Rukh Khan -> Sachin Tendulkar -> Lata Mangeshkar -> Jawaharlal Nehru -> Mahatma Gandhi.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-11",
+    "person_a": "xQc",
+    "person_b": "Sachin Tendulkar",
+    "explanation": "Twitch goblin mode meets the God of Cricket.",
+    "estimated_difficulty": "Chaotic",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: xQc -> Donald Trump -> Kanye West -> Taylor Swift -> Ed Sheeran -> Shah Rukh Khan -> Sachin Tendulkar.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-12",
+    "person_a": "Alia Bhatt",
+    "person_b": "xQc",
+    "explanation": "Met Gala couture to 14-hour Overwatch streams.",
+    "estimated_difficulty": "Hard",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Alia Bhatt -> Shah Rukh Khan -> Ed Sheeran -> Taylor Swift -> Kanye West -> Donald Trump -> xQc.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-13",
+    "person_a": "Deepika Padukone",
+    "person_b": "Kai Cenat",
+    "explanation": "Cannes red carpet to Kai Cenat's Mafiathon bedroom.",
+    "estimated_difficulty": "Hard",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Deepika -> Shah Rukh Khan -> David Beckham -> Cristiano Ronaldo -> IShowSpeed -> Kai Cenat (or via Ed Sheeran -> Taylor -> Kanye -> Kai).",
+    "status": "pending"
+  },
+  {
+    "id": "prop-14",
+    "person_a": "Rohit Sharma",
+    "person_b": "Drake",
+    "explanation": "Mumbai Indians pull shots to OVO Sound.",
+    "estimated_difficulty": "Medium",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Rohit Sharma -> Virat Kohli -> David Beckham -> Cristiano Ronaldo -> IShowSpeed -> Kai Cenat -> Drake.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-15",
+    "person_a": "Badshah",
+    "person_b": "Mahatma Gandhi",
+    "explanation": "DJ Waley Babu bridging all the way back to 1947.",
+    "estimated_difficulty": "Unhinged",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Badshah -> MC Stan -> Salman Khan -> Shah Rukh Khan -> Sachin Tendulkar -> Lata Mangeshkar -> Jawaharlal Nehru -> Mahatma Gandhi.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-16",
+    "person_a": "Bhuvan Bam",
+    "person_b": "Donald Trump",
+    "explanation": "BB Ki Vines characters ending up at Mar-a-Lago.",
+    "estimated_difficulty": "Medium",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Bhuvan Bam -> Shah Rukh Khan -> Ed Sheeran -> Taylor Swift -> Kanye West -> Donald Trump (note: 5 links if direct via SRK -> Ed, needs 6-link cast!).",
+    "status": "pending"
+  },
+  {
+    "id": "prop-17",
+    "person_a": "Kai Cenat",
+    "person_b": "Vaibhav Sooryavanshi",
+    "explanation": "A Twitch megastar linked to an Indian U-19 cricket prodigy.",
+    "estimated_difficulty": "Chaotic",
+    "feasibility": "feasible_6_plus",
+    "research_note": "Feasible: Kai Cenat -> IShowSpeed -> Cristiano Ronaldo -> David Beckham -> Virat Kohli -> MS Dhoni -> Vaibhav Sooryavanshi.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-18",
+    "person_a": "IShowSpeed",
+    "person_b": "Alia Bhatt",
+    "explanation": "Barking IRL streams across Mumbai to Bollywood's top star.",
+    "estimated_difficulty": "Hard",
+    "feasibility": "needs_verification",
+    "research_note": "Likely 4-5 links via MC Stan -> Salman Khan -> Shah Rukh Khan -> Alia Bhatt; would need careful cast scoping or longer detour for 6+ links.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-19",
+    "person_a": "Taylor Swift",
+    "person_b": "Puneet Superstar",
+    "explanation": "Swifties and Lord Puneet fans forced into the same universe.",
+    "estimated_difficulty": "Chaotic",
+    "feasibility": "needs_verification",
+    "research_note": "Shortest real route Taylor -> Ed Sheeran -> Shah Rukh Khan -> Salman Khan -> Puneet Superstar is 4 links; needs detour cast to enforce 6+ links.",
+    "status": "pending"
+  },
+  {
+    "id": "prop-20",
+    "person_a": "MrBeast",
+    "person_b": "MS Dhoni",
+    "explanation": "YouTube's biggest spender meets Captain Cool.",
+    "estimated_difficulty": "Easy",
+    "feasibility": "risk_too_short",
+    "research_note": "Risk: MrBeast -> CarryMinati -> Tanmay Bhat -> MS Dhoni is only 3 verified links (too short for the 6-link rule without scoping).",
+    "status": "pending"
+  }
+]

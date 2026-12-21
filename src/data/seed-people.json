@@ -1,0 +1,636 @@
+[
+  {
+    "id": "mc-stan",
+    "name": "MC Stan",
+    "aliases": [
+      "Altaf Tadavi",
+      "Stan",
+      "Basti Ka Hasti"
+    ],
+    "short_description": "Indian rapper, producer, and Bigg Boss 16 winner",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/MC_Stan_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:MC_Stan_in_2023.jpg"
+  },
+  {
+    "id": "donald-trump",
+    "name": "Donald Trump",
+    "aliases": [
+      "Trump",
+      "Donald J. Trump",
+      "POTUS"
+    ],
+    "short_description": "45th & 47th President of the United States",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Daniel Torok",
+    "image_license": "Public domain",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  },
+  {
+    "id": "puneet-superstar",
+    "name": "Puneet Superstar",
+    "aliases": [
+      "Lord Puneet",
+      "Prakash Kumar",
+      "Puneet"
+    ],
+    "short_description": "Viral Indian internet personality and meme icon",
+    "image_url": "",
+    "image_author": "Wikimedia Commons",
+    "image_license": "Public domain",
+    "image_source_page": "https://en.wikipedia.org/wiki/Puneet_Superstar"
+  },
+  {
+    "id": "kanye-west",
+    "name": "Kanye West",
+    "aliases": [
+      "Ye",
+      "Yeezy",
+      "Kanye"
+    ],
+    "short_description": "Grammy-winning American rapper, producer, and designer",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/960px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "David Shankbone",
+    "image_license": "Public domain",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg"
+  },
+  {
+    "id": "samay-raina",
+    "name": "Samay Raina",
+    "aliases": [
+      "Samay",
+      "Supreme Leader"
+    ],
+    "short_description": "Indian stand-up comedian, chess streamer, and Latent host",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Samay_raina_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "9Vivek4",
+    "image_license": "CC BY-SA 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Samay_raina_(cropped).jpg"
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "aliases": [
+      "CR7",
+      "Ronaldo"
+    ],
+    "short_description": "Portuguese football icon and five-time Ballon d'Or winner",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/960px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Bryan Berlin",
+    "image_license": "CC BY-SA 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+  },
+  {
+    "id": "johnny-sins",
+    "name": "Johnny Sins",
+    "aliases": [
+      "Steven Wolfe",
+      "Sins"
+    ],
+    "short_description": "American internet meme icon and adult film actor",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Guy%2C_Ava_Lauren_at_XRCO_Awards_2007_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Photo from www.lukeford.net",
+    "image_license": "CC BY-SA 2.5",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Guy,_Ava_Lauren_at_XRCO_Awards_2007_1_(cropped).jpg"
+  },
+  {
+    "id": "vaibhav-sooryavanshi",
+    "name": "Vaibhav Sooryavanshi",
+    "aliases": [
+      "Vaibhav Suryavanshi",
+      "Vaibhav"
+    ],
+    "short_description": "Teenage Indian batting prodigy for Rajasthan Royals",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Vaibhav_Suryavanshi_meets_PM_Modi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Prime Minister's Office",
+    "image_license": "GODL-India",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Vaibhav_Suryavanshi_meets_PM_Modi.jpg"
+  },
+  {
+    "id": "elvish-yadav",
+    "name": "Elvish Yadav",
+    "aliases": [
+      "Elvish",
+      "Siddharth Yadav",
+      "Rao Sahab"
+    ],
+    "short_description": "Indian YouTuber and Bigg Boss OTT 2 winner",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Elvish_Yadav_snapped_at_BiggBoss_OTT2_Party_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Elvish_Yadav_snapped_at_BiggBoss_OTT2_Party_(cropped).jpg"
+  },
+  {
+    "id": "elon-musk",
+    "name": "Elon Musk",
+    "aliases": [
+      "Musk",
+      "Technoking"
+    ],
+    "short_description": "CEO of Tesla, SpaceX, and owner of X",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg/960px-Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Gage Skidmore",
+    "image_license": "CC BY-SA 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
+  },
+  {
+    "id": "virat-kohli",
+    "name": "Virat Kohli",
+    "aliases": [
+      "Kohli",
+      "King Kohli",
+      "Cheeku"
+    ],
+    "short_description": "Indian cricket superstar and former national captain",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Prime Minister's Office",
+    "image_license": "GODL-India",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg"
+  },
+  {
+    "id": "travis-scott",
+    "name": "Travis Scott",
+    "aliases": [
+      "La Flame",
+      "Jacques Webster",
+      "Cactus Jack"
+    ],
+    "short_description": "American rapper, producer, and Astroworld hitmaker",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TravisScott-byPhilipRomano_%28cropped%29.jpg/960px-TravisScott-byPhilipRomano_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "PhilipRomano",
+    "image_license": "CC BY-SA 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano_(cropped).jpg"
+  },
+  {
+    "id": "ishowspeed",
+    "name": "IShowSpeed",
+    "aliases": [
+      "Speed",
+      "Darren Watkins Jr.",
+      "Darren Watkins"
+    ],
+    "short_description": "Viral American livestreamer and internet personality",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/960px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Chin Yu Chu",
+    "image_license": "CC BY-SA 2.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:IShowSpeed_at_Chinatown_(Portrait)_04.jpg"
+  },
+  {
+    "id": "mahatma-gandhi",
+    "name": "Mahatma Gandhi",
+    "aliases": [
+      "Gandhi",
+      "Mohandas Gandhi",
+      "Bapu"
+    ],
+    "short_description": "Leader of India's nonviolent independence movement",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/960px-Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Elliott & Fry",
+    "image_license": "Public domain",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+  },
+  {
+    "id": "magnus-carlsen",
+    "name": "Magnus Carlsen",
+    "aliases": [
+      "Magnus",
+      "Carlsen"
+    ],
+    "short_description": "Five-time World Chess Champion from Norway",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Frans Peeters Photography",
+    "image_license": "CC BY-SA 2.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg"
+  },
+  {
+    "id": "ms-dhoni",
+    "name": "MS Dhoni",
+    "aliases": [
+      "Dhoni",
+      "Mahi",
+      "Captain Cool",
+      "Thala"
+    ],
+    "short_description": "World Cup-winning Indian cricket captain",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "RIGI",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_(Prabhav_%2723_-_RiGI_2023).jpg"
+  },
+  {
+    "id": "arpit-bala",
+    "name": "Arpit Bala",
+    "aliases": [
+      "Arpit",
+      "Bala"
+    ],
+    "short_description": "Indian musician, streamer, and internet satirist",
+    "image_url": "",
+    "image_author": "Monogram fallback (no Commons photo)",
+    "image_license": "N/A",
+    "image_source_page": "https://commons.wikimedia.org/"
+  },
+  {
+    "id": "carryminati",
+    "name": "CarryMinati",
+    "aliases": [
+      "Carry",
+      "Ajey Nagar"
+    ],
+    "short_description": "India's most-subscribed solo comedy YouTuber and roaster",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ajey_Nagar_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Ajey_Nagar_2022.jpg"
+  },
+  {
+    "id": "bhuvan-bam",
+    "name": "Bhuvan Bam",
+    "aliases": [
+      "BB",
+      "BB Ki Vines",
+      "Titu Mama"
+    ],
+    "short_description": "Indian comedian, actor, and creator of BB Ki Vines",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bhuvan_Bam_at_Myntra%27s_Creator_Fest_2023_event_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Bhuvan_Bam_at_Myntra%27s_Creator_Fest_2023_event_(cropped).jpg"
+  },
+  {
+    "id": "ashish-chanchlani",
+    "name": "Ashish Chanchlani",
+    "aliases": [
+      "Ashish",
+      "ACV"
+    ],
+    "short_description": "Indian sketch-comedy creator and YouTuber",
+    "image_url": "",
+    "image_author": "Monogram fallback (no Commons photo)",
+    "image_license": "N/A",
+    "image_source_page": "https://commons.wikimedia.org/"
+  },
+  {
+    "id": "tanmay-bhat",
+    "name": "Tanmay Bhat",
+    "aliases": [
+      "Tanmay",
+      "AIB Tanmay"
+    ],
+    "short_description": "Indian comedian, YouTuber, and Moonshot co-founder",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Tanmay_Bhat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "All India Bakchod",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Tanmay_Bhat.png"
+  },
+  {
+    "id": "raj-shamani",
+    "name": "Raj Shamani",
+    "aliases": [
+      "Shamani",
+      "Figuring Out"
+    ],
+    "short_description": "Indian podcaster and creator of Figuring Out",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Raj_Shamani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "JeevanPant",
+    "image_license": "CC0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Raj_Shamani.jpg"
+  },
+  {
+    "id": "kai-cenat",
+    "name": "Kai Cenat",
+    "aliases": [
+      "Kai"
+    ],
+    "short_description": "Record-breaking Twitch streamer and content creator",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kai_Cenat_July_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "ImDavisss Live",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Kai_Cenat_July_2025.jpg"
+  },
+  {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "aliases": [
+      "Jimmy Donaldson",
+      "Mr Beast"
+    ],
+    "short_description": "Most-subscribed YouTuber in the world",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/MrBeast_in_2026_%28cropped_4%29.png/960px-MrBeast_in_2026_%28cropped_4%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Tyren Redd",
+    "image_license": "CC BY 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:MrBeast_in_2026_(cropped_4).png"
+  },
+  {
+    "id": "xqc",
+    "name": "xQc",
+    "aliases": [
+      "Felix Lengyel",
+      "xQcOW"
+    ],
+    "short_description": "Canadian Twitch & Kick livestreamer",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/XQc_July_4_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Esfand",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:XQc_July_4_2023.jpg"
+  },
+  {
+    "id": "badshah",
+    "name": "Badshah",
+    "aliases": [
+      "Aditya Prateek Singh Sisodia"
+    ],
+    "short_description": "Indian rapper, singer, and Bollywood hitmaker",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Badshah_in_2017_at_Mirchi_Music_Awards.png/960px-Badshah_in_2017_at_Mirchi_Music_Awards.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "MIrchi Plus or its parent organizations",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Badshah_in_2017_at_Mirchi_Music_Awards.png"
+  },
+  {
+    "id": "diljit-dosanjh",
+    "name": "Diljit Dosanjh",
+    "aliases": [
+      "Diljit"
+    ],
+    "short_description": "Punjabi music superstar and Coachella performer",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Diljit_Dosanjh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Prime Minister's Office",
+    "image_license": "GODL-India",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Diljit_Dosanjh.jpg"
+  },
+  {
+    "id": "drake",
+    "name": "Drake",
+    "aliases": [
+      "Aubrey Graham",
+      "Drizzy",
+      "Champagne Papi"
+    ],
+    "short_description": "Canadian rapper and global chart-topping artist",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "GabboT",
+    "image_license": "CC BY-SA 2.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg"
+  },
+  {
+    "id": "taylor-swift",
+    "name": "Taylor Swift",
+    "aliases": [
+      "Swift",
+      "T-Swift"
+    ],
+    "short_description": "American pop icon and Eras Tour record-breaker",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/960px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "iHeartRadioCA",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png"
+  },
+  {
+    "id": "ed-sheeran",
+    "name": "Ed Sheeran",
+    "aliases": [
+      "Sheeran"
+    ],
+    "short_description": "British singer-songwriter and global arena headliner",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ed_Sheeran_2022_%283x4_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Number 10",
+    "image_license": "CC BY 2.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_(3x4_crop).jpg"
+  },
+  {
+    "id": "lata-mangeshkar",
+    "name": "Lata Mangeshkar",
+    "aliases": [
+      "Lata Didi",
+      "Lataji"
+    ],
+    "short_description": "Legendary Indian playback singer and Bharat Ratna laureate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lata_Mangeshkar_-_still_29065_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Lata_Mangeshkar_-_still_29065_crop.jpg"
+  },
+  {
+    "id": "rohit-sharma",
+    "name": "Rohit Sharma",
+    "aliases": [
+      "Hitman",
+      "Rohit",
+      "Ro"
+    ],
+    "short_description": "Indian cricket captain and ODI double-centurion",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Prime Minister's Office",
+    "image_license": "GODL-India",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_(Cropped).jpg"
+  },
+  {
+    "id": "sachin-tendulkar",
+    "name": "Sachin Tendulkar",
+    "aliases": [
+      "Sachin",
+      "Master Blaster",
+      "God of Cricket"
+    ],
+    "short_description": "Indian cricket legend with 100 international centuries",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg/960px-The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "British High Commission, New Delhi",
+    "image_license": "CC BY-SA 2.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit(26271019082).jpg"
+  },
+  {
+    "id": "shah-rukh-khan",
+    "name": "Shah Rukh Khan",
+    "aliases": [
+      "SRK",
+      "King Khan",
+      "Badshah of Bollywood"
+    ],
+    "short_description": "Indian film superstar and Kolkata Knight Riders co-owner",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro_(cropped).jpg"
+  },
+  {
+    "id": "salman-khan",
+    "name": "Salman Khan",
+    "aliases": [
+      "Bhai",
+      "Sallu",
+      "Bhaijaan"
+    ],
+    "short_description": "Indian film star and longtime Bigg Boss host",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Salman_Khan_January_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Salman_Khan_January_2015.jpg"
+  },
+  {
+    "id": "ranveer-singh",
+    "name": "Ranveer Singh",
+    "aliases": [
+      "Ranveer"
+    ],
+    "short_description": "Indian actor known for high-energy roles and Bold Care",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ranveer_Singh_in_2023_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Ranveer_Singh_in_2023_(1)_(cropped).jpg"
+  },
+  {
+    "id": "alia-bhatt",
+    "name": "Alia Bhatt",
+    "aliases": [
+      "Alia"
+    ],
+    "short_description": "National Award-winning Indian and Hollywood actress",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_%28cropped%29_%28cropped%29.jpg/960px-Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Gabriel Hutchinson",
+    "image_license": "CC BY-SA 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_(cropped)_(cropped).jpg"
+  },
+  {
+    "id": "deepika-padukone",
+    "name": "Deepika Padukone",
+    "aliases": [
+      "Deepika"
+    ],
+    "short_description": "Indian actress and global luxury brand ambassador",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Deepika_Padukone_2025_%281%29.png/960px-Deepika_Padukone_2025_%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Narendra Modi",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Deepika_Padukone_2025_(1).png"
+  },
+  {
+    "id": "amitabh-bachchan",
+    "name": "Amitabh Bachchan",
+    "aliases": [
+      "Big B",
+      "Sr Bachchan"
+    ],
+    "short_description": "Iconic Indian actor and Kaun Banega Crorepati host",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Indian_actor_Amitabh_Bachchan.jpg/960px-Indian_actor_Amitabh_Bachchan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "File:Amitabh Bacchan and Shrinivas Kulkarni.jpg : Shrinivaskulkarni1388 derivative work: Junior Jumper",
+    "image_license": "CC BY-SA 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Indian_actor_Amitabh_Bachchan.jpg"
+  },
+  {
+    "id": "priyanka-chopra",
+    "name": "Priyanka Chopra",
+    "aliases": [
+      "PeeCee",
+      "Priyanka Chopra Jonas"
+    ],
+    "short_description": "Indian actress, producer, and global star",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Priyanka_Chopra_at_Bulgary_launch%2C_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Priyanka_Chopra_at_Bulgary_launch,_2024_(cropped).jpg"
+  },
+  {
+    "id": "anushka-sharma",
+    "name": "Anushka Sharma",
+    "aliases": [
+      "Anushka"
+    ],
+    "short_description": "Bollywood actress and film producer",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Anushka_Sharma_promoting_Zero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Bollywood Hungama",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Anushka_Sharma_promoting_Zero.jpg"
+  },
+  {
+    "id": "lionel-messi",
+    "name": "Lionel Messi",
+    "aliases": [
+      "Messi",
+      "Leo Messi",
+      "LM10"
+    ],
+    "short_description": "Argentine World Cup-winning football legend",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Bryan Berlin",
+    "image_license": "CC BY-SA 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+  },
+  {
+    "id": "david-beckham",
+    "name": "David Beckham",
+    "aliases": [
+      "Beckham",
+      "Becks"
+    ],
+    "short_description": "English football icon and Inter Miami co-owner",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Soccer Aid for Unicef",
+    "image_license": "CC BY 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg"
+  },
+  {
+    "id": "viswanathan-anand",
+    "name": "Viswanathan Anand",
+    "aliases": [
+      "Vishy",
+      "Vishy Anand",
+      "Anand"
+    ],
+    "short_description": "Five-time World Chess Champion from India",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Viswanathan_Anand_%282016%29_%28cropped%29.jpeg/960px-Viswanathan_Anand_%282016%29_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Wolfgang Jekel",
+    "image_license": "CC BY 2.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Viswanathan_Anand_(2016)_(cropped).jpeg"
+  },
+  {
+    "id": "joe-russo",
+    "name": "Joe Russo",
+    "aliases": [
+      "Russo Brothers"
+    ],
+    "short_description": "Co-director of Avengers: Endgame and Citadel producer",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg/960px-Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Gage Skidmore",
+    "image_license": "CC BY-SA 3.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg"
+  },
+  {
+    "id": "jawaharlal-nehru",
+    "name": "Jawaharlal Nehru",
+    "aliases": [
+      "Nehru",
+      "Pandit Nehru"
+    ],
+    "short_description": "First Prime Minister of independent India",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nehru_in_the_Netherlands%2C_1957.jpg/960px-Nehru_in_the_Netherlands%2C_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Harry Pot",
+    "image_license": "CC0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Nehru_in_the_Netherlands,_1957.jpg"
+  },
+  {
+    "id": "bill-gates",
+    "name": "Bill Gates",
+    "aliases": [
+      "Gates"
+    ],
+    "short_description": "Microsoft co-founder and global philanthropist",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg/960px-Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_author": "Bogdan Hoyaux / European Union",
+    "image_license": "CC BY 4.0",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg"
+  },
+  {
+    "id": "narendra-modi",
+    "name": "Narendra Modi",
+    "aliases": [
+      "PM Modi",
+      "Modi",
+      "NaMo"
+    ],
+    "short_description": "Prime Minister of India since 2014",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Narendra_Modi_Portrait_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_author": "Prime Minister's Office",
+    "image_license": "GODL-India",
+    "image_source_page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Portrait_2026.jpg"
+  }
+]

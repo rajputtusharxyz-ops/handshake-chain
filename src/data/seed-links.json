@@ -1,0 +1,712 @@
+[
+  {
+    "id": "link-mcstan-badshah",
+    "person_a": "mc-stan",
+    "person_b": "badshah",
+    "note": "Collaborated on 'Drinks On Me' (Ek Tha Raja)",
+    "nature": "Collaborators",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Ek_Tha_Raja",
+    "verified": true
+  },
+  {
+    "id": "link-mcstan-salman",
+    "person_a": "mc-stan",
+    "person_b": "salman-khan",
+    "note": "Won Bigg Boss 16 hosted by Salman Khan",
+    "nature": "Reality TV interaction",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/MC_Stan",
+    "verified": true
+  },
+  {
+    "id": "link-mcstan-samay",
+    "person_a": "mc-stan",
+    "person_b": "samay-raina",
+    "note": "Judging panel on India's Got Latent S2E8",
+    "nature": "Show appearance",
+    "year": 2026,
+    "source_url": "https://en.wikipedia.org/wiki/India%27s_Got_Latent",
+    "verified": true
+  },
+  {
+    "id": "link-mcstan-speed",
+    "person_a": "mc-stan",
+    "person_b": "ishowspeed",
+    "note": "Mumbai IRL livestream meetup",
+    "nature": "In-person meeting",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/IShowSpeed",
+    "verified": true
+  },
+  {
+    "id": "link-badshah-diljit",
+    "person_a": "badshah",
+    "person_b": "diljit-dosanjh",
+    "note": "Collaborated on hit track 'Proper Patola'",
+    "nature": "Collaborators",
+    "year": 2013,
+    "source_url": "https://en.wikipedia.org/wiki/Proper_Patola",
+    "verified": true
+  },
+  {
+    "id": "link-diljit-edsheeran",
+    "person_a": "diljit-dosanjh",
+    "person_b": "ed-sheeran",
+    "note": "Surprise live duet of 'Lover' in Mumbai",
+    "nature": "Live concert duet",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Diljit_Dosanjh",
+    "verified": true
+  },
+  {
+    "id": "link-edsheeran-srk",
+    "person_a": "ed-sheeran",
+    "person_b": "shah-rukh-khan",
+    "note": "Visited Shah Rukh Khan at Mannat in Mumbai",
+    "nature": "In-person meeting",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+    "verified": true
+  },
+  {
+    "id": "link-edsheeran-taylor",
+    "person_a": "ed-sheeran",
+    "person_b": "taylor-swift",
+    "note": "Collaborated on 'Everything Has Changed' & Eras Tour",
+    "nature": "Collaborators",
+    "year": 2012,
+    "source_url": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+    "verified": true
+  },
+  {
+    "id": "link-taylor-kanye",
+    "person_a": "taylor-swift",
+    "person_b": "kanye-west",
+    "note": "2009 MTV Video Music Awards stage interruption",
+    "nature": "Live award show interaction",
+    "year": 2009,
+    "source_url": "https://en.wikipedia.org/wiki/2009_MTV_Video_Music_Awards",
+    "verified": true
+  },
+  {
+    "id": "link-kanye-trump",
+    "person_a": "kanye-west",
+    "person_b": "donald-trump",
+    "note": "White House Oval Office meeting",
+    "nature": "In-person meeting",
+    "year": 2018,
+    "source_url": "https://en.wikipedia.org/wiki/Kanye_West",
+    "verified": true
+  },
+  {
+    "id": "link-kanye-musk",
+    "person_a": "kanye-west",
+    "person_b": "elon-musk",
+    "note": "SpaceX factory tour and documented in-person meetups",
+    "nature": "In-person meeting",
+    "year": 2011,
+    "source_url": "https://en.wikipedia.org/wiki/Kanye_West",
+    "verified": true
+  },
+  {
+    "id": "link-kanye-travis",
+    "person_a": "kanye-west",
+    "person_b": "travis-scott",
+    "note": "GOOD Music collaborators and live performances",
+    "nature": "Collaborators",
+    "year": 2013,
+    "source_url": "https://en.wikipedia.org/wiki/Travis_Scott",
+    "verified": true
+  },
+  {
+    "id": "link-kanye-kaicenat",
+    "person_a": "kanye-west",
+    "person_b": "kai-cenat",
+    "note": "Grammy Awards IRL stream encounter",
+    "nature": "In-person meeting",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/Kai_Cenat",
+    "verified": true
+  },
+  {
+    "id": "link-travis-drake",
+    "person_a": "travis-scott",
+    "person_b": "drake",
+    "note": "Collaborated on 'SICKO MODE' (Astroworld)",
+    "nature": "Collaborators",
+    "year": 2018,
+    "source_url": "https://en.wikipedia.org/wiki/Travis_Scott",
+    "verified": true
+  },
+  {
+    "id": "link-drake-kaicenat",
+    "person_a": "drake",
+    "person_b": "kai-cenat",
+    "note": "Documented in-person meetups & stream interactions",
+    "nature": "In-person meeting",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Kai_Cenat",
+    "verified": true
+  },
+  {
+    "id": "link-kaicenat-speed",
+    "person_a": "kai-cenat",
+    "person_b": "ishowspeed",
+    "note": "Joint IRL livestreams and studio collaborations",
+    "nature": "Collaborators",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/IShowSpeed",
+    "verified": true
+  },
+  {
+    "id": "link-kaicenat-mrbeast",
+    "person_a": "kai-cenat",
+    "person_b": "mrbeast",
+    "note": "On-set livestream stunts and creator collaborations",
+    "nature": "Collaborators",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Kai_Cenat",
+    "verified": true
+  },
+  {
+    "id": "link-speed-ronaldo",
+    "person_a": "ishowspeed",
+    "person_b": "cristiano-ronaldo",
+    "note": "Met outside the stadium in Lisbon after Portugal match",
+    "nature": "In-person meeting",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/IShowSpeed",
+    "verified": true
+  },
+  {
+    "id": "link-mrbeast-ronaldo",
+    "person_a": "mrbeast",
+    "person_b": "cristiano-ronaldo",
+    "note": "Filmed 'I Met MrBeast To Break The Internet' collaboration",
+    "nature": "Collaborators",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/MrBeast",
+    "verified": true
+  },
+  {
+    "id": "link-mrbeast-carry",
+    "person_a": "mrbeast",
+    "person_b": "carryminati",
+    "note": "CarryMinati competed in MrBeast's 50 YouTubers video",
+    "nature": "Collaborators",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/CarryMinati",
+    "verified": true
+  },
+  {
+    "id": "link-mrbeast-musk",
+    "person_a": "mrbeast",
+    "person_b": "elon-musk",
+    "note": "Documented in-person meeting shared by MrBeast",
+    "nature": "In-person meeting",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/MrBeast",
+    "verified": true
+  },
+  {
+    "id": "link-musk-trump",
+    "person_a": "elon-musk",
+    "person_b": "donald-trump",
+    "note": "Joint appearances at Mar-a-Lago and the White House",
+    "nature": "In-person meeting",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Elon_Musk",
+    "verified": true
+  },
+  {
+    "id": "link-xqc-trump",
+    "person_a": "xqc",
+    "person_b": "donald-trump",
+    "note": "Met during Adin Ross's Mar-a-Lago livestream",
+    "nature": "Livestream appearance",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/xQc",
+    "verified": true
+  },
+  {
+    "id": "link-puneet-salman",
+    "person_a": "puneet-superstar",
+    "person_b": "salman-khan",
+    "note": "Bigg Boss OTT Season 2 premiere stage interaction",
+    "nature": "Reality TV interaction",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Bigg_Boss_OTT_(Hindi_TV_series)_season_2",
+    "verified": true
+  },
+  {
+    "id": "link-elvish-salman",
+    "person_a": "elvish-yadav",
+    "person_b": "salman-khan",
+    "note": "Won Bigg Boss OTT Season 2 hosted by Salman Khan",
+    "nature": "Reality TV interaction",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Elvish_Yadav",
+    "verified": true
+  },
+  {
+    "id": "link-salman-srk",
+    "person_a": "salman-khan",
+    "person_b": "shah-rukh-khan",
+    "note": "Co-starred in Karan Arjun and Pathaan",
+    "nature": "Co-stars",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+    "verified": true
+  },
+  {
+    "id": "link-srk-bhuvan",
+    "person_a": "shah-rukh-khan",
+    "person_b": "bhuvan-bam",
+    "note": "Inaugural guest on Bhuvan Bam's Titu Talks Episode 1",
+    "nature": "Talk show interview",
+    "year": 2018,
+    "source_url": "https://en.wikipedia.org/wiki/Bhuvan_Bam",
+    "verified": true
+  },
+  {
+    "id": "link-srk-beckham",
+    "person_a": "shah-rukh-khan",
+    "person_b": "david-beckham",
+    "note": "Hosted David Beckham for dinner at Mannat in Mumbai",
+    "nature": "In-person meeting",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+    "verified": true
+  },
+  {
+    "id": "link-srk-sachin",
+    "person_a": "shah-rukh-khan",
+    "person_b": "sachin-tendulkar",
+    "note": "Met at Mumbai celebrations and IPL events",
+    "nature": "In-person meeting",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "verified": true
+  },
+  {
+    "id": "link-srk-kohli",
+    "person_a": "shah-rukh-khan",
+    "person_b": "virat-kohli",
+    "note": "Post-match pitch interaction at Eden Gardens (KKR vs RCB)",
+    "nature": "In-person meeting",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+    "verified": true
+  },
+  {
+    "id": "link-srk-deepika",
+    "person_a": "shah-rukh-khan",
+    "person_b": "deepika-padukone",
+    "note": "Co-starred in Om Shanti Om, Chennai Express, and Pathaan",
+    "nature": "Co-stars",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Deepika_Padukone",
+    "verified": true
+  },
+  {
+    "id": "link-srk-alia",
+    "person_a": "shah-rukh-khan",
+    "person_b": "alia-bhatt",
+    "note": "Co-starred together in Dear Zindagi",
+    "nature": "Co-stars",
+    "year": 2016,
+    "source_url": "https://en.wikipedia.org/wiki/Alia_Bhatt",
+    "verified": true
+  },
+  {
+    "id": "link-ranveer-deepika",
+    "person_a": "ranveer-singh",
+    "person_b": "deepika-padukone",
+    "note": "Married and co-starred in Bajirao Mastani and 83",
+    "nature": "Marriage & co-stars",
+    "year": 2018,
+    "source_url": "https://en.wikipedia.org/wiki/Ranveer_Singh",
+    "verified": true
+  },
+  {
+    "id": "link-ranveer-johnny",
+    "person_a": "ranveer-singh",
+    "person_b": "johnny-sins",
+    "note": "Co-starred in Bold Care's viral Indian ad campaign",
+    "nature": "Collaborators",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Ranveer_Singh",
+    "verified": true
+  },
+  {
+    "id": "link-ranveer-dhoni",
+    "person_a": "ranveer-singh",
+    "person_b": "ms-dhoni",
+    "note": "Played together in All Stars Football Club charity match",
+    "nature": "Charity match",
+    "year": 2021,
+    "source_url": "https://en.wikipedia.org/wiki/Ranveer_Singh",
+    "verified": true
+  },
+  {
+    "id": "link-ranveer-rohit",
+    "person_a": "ranveer-singh",
+    "person_b": "rohit-sharma",
+    "note": "Met at brand & official promotional appearances",
+    "nature": "In-person meeting",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+    "verified": true
+  },
+  {
+    "id": "link-johnny-bhuvan",
+    "person_a": "johnny-sins",
+    "person_b": "bhuvan-bam",
+    "note": "Guest on Episode 2 of Bhuvan Bam's Titu Talks",
+    "nature": "Talk show interview",
+    "year": 2019,
+    "source_url": "https://en.wikipedia.org/wiki/Bhuvan_Bam",
+    "verified": true
+  },
+  {
+    "id": "link-bhuvan-samay",
+    "person_a": "bhuvan-bam",
+    "person_b": "samay-raina",
+    "note": "Appeared together on Kaun Banega Crorepati S16 Creators Special",
+    "nature": "Show appearance",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+    "verified": true
+  },
+  {
+    "id": "link-bhuvan-ashish",
+    "person_a": "bhuvan-bam",
+    "person_b": "ashish-chanchlani",
+    "note": "Co-headlined YouTube FanFest India live shows",
+    "nature": "Live stage appearance",
+    "year": 2019,
+    "source_url": "https://en.wikipedia.org/wiki/Bhuvan_Bam",
+    "verified": true
+  },
+  {
+    "id": "link-samay-tanmay",
+    "person_a": "samay-raina",
+    "person_b": "tanmay-bhat",
+    "note": "Co-panelists on India's Got Latent & KBC S16",
+    "nature": "Show appearance",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/Samay_Raina",
+    "verified": true
+  },
+  {
+    "id": "link-samay-arpit",
+    "person_a": "samay-raina",
+    "person_b": "arpit-bala",
+    "note": "Appeared together on India's Got Latent & livestreams",
+    "nature": "Show appearance",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/India%27s_Got_Latent",
+    "verified": true
+  },
+  {
+    "id": "link-samay-magnus",
+    "person_a": "samay-raina",
+    "person_b": "magnus-carlsen",
+    "note": "Played live charity chess match on Samay's stream",
+    "nature": "Livestream match",
+    "year": 2020,
+    "source_url": "https://en.wikipedia.org/wiki/Samay_Raina",
+    "verified": true
+  },
+  {
+    "id": "link-samay-amitabh",
+    "person_a": "samay-raina",
+    "person_b": "amitabh-bachchan",
+    "note": "Hot seat guest on Kaun Banega Crorepati S16 Ep 125",
+    "nature": "Show appearance",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+    "verified": true
+  },
+  {
+    "id": "link-tanmay-carry",
+    "person_a": "tanmay-bhat",
+    "person_b": "carryminati",
+    "note": "Met on creator panels and live events in India",
+    "nature": "In-person event",
+    "year": 2022,
+    "source_url": "https://en.wikipedia.org/wiki/CarryMinati",
+    "verified": true
+  },
+  {
+    "id": "link-tanmay-arpit",
+    "person_a": "tanmay-bhat",
+    "person_b": "arpit-bala",
+    "note": "Shared panel on India's Got Latent Season 2",
+    "nature": "Show appearance",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/India%27s_Got_Latent",
+    "verified": true
+  },
+  {
+    "id": "link-tanmay-dhoni",
+    "person_a": "tanmay-bhat",
+    "person_b": "ms-dhoni",
+    "note": "Shared stage at RiGI Prabhav creator event",
+    "nature": "In-person event",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "verified": true
+  },
+  {
+    "id": "link-magnus-anand",
+    "person_a": "magnus-carlsen",
+    "person_b": "viswanathan-anand",
+    "note": "World Chess Championship 2013 & 2014 opponents",
+    "nature": "Championship match",
+    "year": 2013,
+    "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2013",
+    "verified": true
+  },
+  {
+    "id": "link-anand-dhoni",
+    "person_a": "viswanathan-anand",
+    "person_b": "ms-dhoni",
+    "note": "MS Dhoni felicitated Viswanathan Anand in Chennai for AICF",
+    "nature": "In-person felicitation",
+    "year": 2008,
+    "source_url": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+    "verified": true
+  },
+  {
+    "id": "link-dhoni-kohli",
+    "person_a": "ms-dhoni",
+    "person_b": "virat-kohli",
+    "note": "India national cricket teammates and captains (2008–2019)",
+    "nature": "Teammates",
+    "year": 2011,
+    "source_url": "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "verified": true
+  },
+  {
+    "id": "link-dhoni-sachin",
+    "person_a": "ms-dhoni",
+    "person_b": "sachin-tendulkar",
+    "note": "2011 Cricket World Cup-winning India teammates",
+    "nature": "Teammates",
+    "year": 2011,
+    "source_url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "verified": true
+  },
+  {
+    "id": "link-dhoni-vaibhav",
+    "person_a": "ms-dhoni",
+    "person_b": "vaibhav-sooryavanshi",
+    "note": "Post-match handshake where Vaibhav touched Dhoni's feet (IPL 2025)",
+    "nature": "Post-match handshake",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/Vaibhav_Suryavanshi",
+    "verified": true
+  },
+  {
+    "id": "link-dhoni-rajshamani",
+    "person_a": "ms-dhoni",
+    "person_b": "raj-shamani",
+    "note": "Exclusive podcast conversation hosted by Raj Shamani",
+    "nature": "Podcast interview",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "verified": true
+  },
+  {
+    "id": "link-rajshamani-billgates",
+    "person_a": "raj-shamani",
+    "person_b": "bill-gates",
+    "note": "Bill Gates appeared on Figuring Out Episode 335",
+    "nature": "Podcast interview",
+    "year": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/Bill_Gates",
+    "verified": true
+  },
+  {
+    "id": "link-sachin-billgates",
+    "person_a": "sachin-tendulkar",
+    "person_b": "bill-gates",
+    "note": "Met in Mumbai on philanthropy & ate vada pav together",
+    "nature": "In-person meeting",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "verified": true
+  },
+  {
+    "id": "link-sachin-kohli",
+    "person_a": "sachin-tendulkar",
+    "person_b": "virat-kohli",
+    "note": "2011 Cricket World Cup-winning India batting teammates",
+    "nature": "Teammates",
+    "year": 2011,
+    "source_url": "https://en.wikipedia.org/wiki/Virat_Kohli",
+    "verified": true
+  },
+  {
+    "id": "link-sachin-lata",
+    "person_a": "sachin-tendulkar",
+    "person_b": "lata-mangeshkar",
+    "note": "Photographed together in Mumbai; decades-long personal bond",
+    "nature": "In-person meeting",
+    "year": 2014,
+    "source_url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+    "verified": true
+  },
+  {
+    "id": "link-kohli-anushka",
+    "person_a": "virat-kohli",
+    "person_b": "anushka-sharma",
+    "note": "Married in December 2017",
+    "nature": "Marriage",
+    "year": 2017,
+    "source_url": "https://en.wikipedia.org/wiki/Virat_Kohli",
+    "verified": true
+  },
+  {
+    "id": "link-kohli-rohit",
+    "person_a": "virat-kohli",
+    "person_b": "rohit-sharma",
+    "note": "India teammates and 2024 T20 World Cup champions",
+    "nature": "Teammates",
+    "year": 2024,
+    "source_url": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+    "verified": true
+  },
+  {
+    "id": "link-kohli-beckham",
+    "person_a": "virat-kohli",
+    "person_b": "david-beckham",
+    "note": "Met on the pitch at Wankhede Stadium (2023 World Cup semi-final)",
+    "nature": "In-person meeting",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/David_Beckham",
+    "verified": true
+  },
+  {
+    "id": "link-beckham-ronaldo",
+    "person_a": "david-beckham",
+    "person_b": "cristiano-ronaldo",
+    "note": "Met at Real Madrid training camp in Los Angeles",
+    "nature": "In-person meeting",
+    "year": 2011,
+    "source_url": "https://en.wikipedia.org/wiki/David_Beckham",
+    "verified": true
+  },
+  {
+    "id": "link-beckham-messi",
+    "person_a": "david-beckham",
+    "person_b": "lionel-messi",
+    "note": "Inter Miami CF co-owner David Beckham welcomed Messi to the club",
+    "nature": "Club co-owner & captain",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "verified": true
+  },
+  {
+    "id": "link-lata-nehru",
+    "person_a": "lata-mangeshkar",
+    "person_b": "jawaharlal-nehru",
+    "note": "Met backstage after 'Aye Mere Watan Ke Logon' in New Delhi",
+    "nature": "In-person backstage meeting",
+    "year": 1963,
+    "source_url": "https://en.wikipedia.org/wiki/Ae_Mere_Watan_Ke_Logon",
+    "verified": true
+  },
+  {
+    "id": "link-nehru-gandhi",
+    "person_a": "jawaharlal-nehru",
+    "person_b": "mahatma-gandhi",
+    "note": "Core colleagues in India's independence movement",
+    "nature": "Political colleagues",
+    "year": 1947,
+    "source_url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+    "verified": true
+  },
+  {
+    "id": "link-ashish-joerusso",
+    "person_a": "ashish-chanchlani",
+    "person_b": "joe-russo",
+    "note": "Interviewed Joe Russo in Mumbai during Avengers: Endgame tour",
+    "nature": "Interview",
+    "year": 2019,
+    "source_url": "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+    "verified": true
+  },
+  {
+    "id": "link-joerusso-priyanka",
+    "person_a": "joe-russo",
+    "person_b": "priyanka-chopra",
+    "note": "Collaborated on Citadel (executive producer & lead actress)",
+    "nature": "Collaborators",
+    "year": 2023,
+    "source_url": "https://en.wikipedia.org/wiki/Citadel_(TV_series)",
+    "verified": true
+  },
+  {
+    "id": "link-priyanka-anushka",
+    "person_a": "priyanka-chopra",
+    "person_b": "anushka-sharma",
+    "note": "Co-starred together in Dil Dhadakne Do",
+    "nature": "Co-stars",
+    "year": 2015,
+    "source_url": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+    "verified": true
+  },
+  {
+    "id": "link-amitabh-srk",
+    "person_a": "amitabh-bachchan",
+    "person_b": "shah-rukh-khan",
+    "note": "Co-starred in Mohabbatein & Kabhi Khushi Kabhie Gham",
+    "nature": "Co-stars",
+    "year": 2001,
+    "source_url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+    "verified": true
+  },
+  {
+    "id": "link-amitabh-lata",
+    "person_a": "amitabh-bachchan",
+    "person_b": "lata-mangeshkar",
+    "note": "Collaborated across classic Bollywood films and cultural tributes",
+    "nature": "Collaborators",
+    "year": 2001,
+    "source_url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+    "verified": true
+  },
+  {
+    "id": "link-mcstan-msdhoni",
+    "person_a": "mc-stan",
+    "person_b": "ms-dhoni",
+    "note": "Co-starred in Fire-Boltt #GaleTohMil commercial shoot",
+    "nature": "Commercial shoot",
+    "year": 2024,
+    "source_url": "https://www.exchange4media.com/advertising-news/ms-dhoni-and-mc-stan-tackle-an-awkward-situation-with-hugs-in-new-ad-for-fire-boltt-131794.html",
+    "verified": true
+  },
+  {
+    "id": "link-msdhoni-modi",
+    "person_a": "ms-dhoni",
+    "person_b": "narendra-modi",
+    "note": "On-field team introduction at Motera Stadium in Ahmedabad",
+    "nature": "In-person meeting",
+    "year": 2010,
+    "source_url": "https://www.tribuneindia.com/news/sports/he-smiled-and-said-to-dhoni-jadeja-on-his-first-meeting-with-pm-modi/",
+    "verified": true
+  },
+  {
+    "id": "link-modi-trump",
+    "person_a": "narendra-modi",
+    "person_b": "donald-trump",
+    "note": "Namaste Trump rally at Motera Stadium and White House summits",
+    "nature": "Summit meeting",
+    "year": 2020,
+    "source_url": "https://en.wikipedia.org/wiki/Namaste_Trump",
+    "verified": true
+  }
+]
