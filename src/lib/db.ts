@@ -89,8 +89,12 @@ function createInitialLocalStore(): LocalStoreData {
 function readLocalStore(): LocalStoreData {
   if (!existsSync(LOCAL_STORE_PATH)) {
     const initial = createInitialLocalStore();
-    mkdirSync(dirname(LOCAL_STORE_PATH), { recursive: true });
-    writeFileSync(LOCAL_STORE_PATH, JSON.stringify(initial, null, 2) + "\n", "utf8");
+    try {
+      mkdirSync(dirname(LOCAL_STORE_PATH), { recursive: true });
+      writeFileSync(LOCAL_STORE_PATH, JSON.stringify(initial, null, 2) + "\n", "utf8");
+    } catch {
+      // Read-only filesystem (e.g. Vercel serverless)
+    }
     return initial;
   }
   const raw = readFileSync(LOCAL_STORE_PATH, "utf8");
@@ -99,13 +103,21 @@ function readLocalStore(): LocalStoreData {
   // Upgrade legacy v1 local store automatically to Gen Z Edition v2
   if ((parsed.datasetVersion ?? 1) < CURRENT_DATASET_VERSION) {
     const upgraded = createInitialLocalStore();
-    writeLocalStore(upgraded);
+    try {
+      writeLocalStore(upgraded);
+    } catch {
+      // Read-only filesystem (e.g. Vercel serverless)
+    }
     return upgraded;
   }
 
   if (!Array.isArray(parsed.pairing_proposals)) {
     parsed.pairing_proposals = pairingProposalsJson as PairingProposal[];
-    writeLocalStore(parsed);
+    try {
+      writeLocalStore(parsed);
+    } catch {
+      // Read-only filesystem (e.g. Vercel serverless)
+    }
   }
   return parsed;
 }

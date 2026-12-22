@@ -158,14 +158,24 @@ function computeImpactWarnings(
 async function buildAdminSnapshot(
   linkImpactWarnings?: LinkImpactWarning[]
 ) {
+  const runStep = async <T>(label: string, fn: () => Promise<T>): Promise<T> => {
+    try {
+      return await fn();
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      console.error(`[admin/data] step="${label}" failed:`, msg);
+      throw err;
+    }
+  };
+
   const [people, links, dbPuzzles, hideUnverified, pairingProposals, schedule] =
     await Promise.all([
-      getAllPeople(),
-      getAllLinks(),
-      getAllDailyPuzzles(),
-      getHideUnverifiedSetting(),
-      getAllPairingProposals(),
-      getGameScheduleSettings(),
+      runStep("getAllPeople", getAllPeople),
+      runStep("getAllLinks", getAllLinks),
+      runStep("getAllDailyPuzzles", getAllDailyPuzzles),
+      runStep("getHideUnverifiedSetting", getHideUnverifiedSetting),
+      runStep("getAllPairingProposals", getAllPairingProposals),
+      runStep("getGameScheduleSettings", getGameScheduleSettings),
     ]);
 
   const realTodayIST = getISTDateString(new Date(), schedule.resetTimeIST);
@@ -219,6 +229,10 @@ export async function GET(request: NextRequest) {
   } catch (err) {
     const message =
       err instanceof Error ? err.message : "Failed to load admin data";
+    console.error("[admin/data] GET 500:", {
+      storageMode: getStorageMode(),
+      error: message,
+    });
     return NextResponse.json(
       { error: message },
       { status: 500, headers: NOINDEX_HEADERS }

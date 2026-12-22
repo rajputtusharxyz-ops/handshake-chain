@@ -126,6 +126,7 @@ export function AdminDashboard() {
   const [devHint, setDevHint] = useState<string | undefined>();
   const [passcode, setPasscode] = useState("");
   const [authError, setAuthError] = useState<string | null>(null);
+  const [dataError, setDataError] = useState<string | null>(null);
 
   const [data, setData] = useState<AdminSnapshot | null>(null);
   const [busy, setBusy] = useState(false);
@@ -197,7 +198,11 @@ export function AdminDashboard() {
       if (json.authenticated) {
         const snapRes = await fetch("/api/admin/data");
         if (snapRes.ok && active) {
+          setDataError(null);
           syncSnapshot((await snapRes.json()) as AdminSnapshot);
+        } else if (active) {
+          const errJson = (await snapRes.json().catch(() => null)) as { error?: string } | null;
+          setDataError(errJson?.error || `Failed to load admin dataset (HTTP ${snapRes.status}).`);
         }
       }
     })();
@@ -418,8 +423,21 @@ export function AdminDashboard() {
 
   if (!data) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-bg font-mono text-xs uppercase tracking-widest text-ink-muted">
-        Loading dataset...
+      <div className="flex min-h-screen flex-col items-center justify-center gap-4 bg-bg px-4 text-center font-mono text-xs uppercase tracking-widest text-ink-muted">
+        {dataError ? (
+          <>
+            <p className="max-w-md text-red-400 normal-case tracking-normal text-sm">{dataError}</p>
+            <button
+              type="button"
+              onClick={() => window.location.reload()}
+              className="rounded-xl border border-[var(--ticket-edge)] bg-surface px-4 py-2 text-xs font-bold text-ink hover:border-[var(--accent)]"
+            >
+              Retry
+            </button>
+          </>
+        ) : (
+          "Loading dataset..."
+        )}
       </div>
     );
   }
