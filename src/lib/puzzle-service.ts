@@ -48,15 +48,17 @@ export function buildMergedPuzzleMap(
   for (const r of launchRecords) mergedMap.set(r.date, r);
   for (const r of dbPuzzles) {
     const base = mergedMap.get(r.date);
+    const samePair =
+      base && base.person_a === r.person_a && base.person_b === r.person_b;
     mergedMap.set(
       r.date,
       base
         ? {
             ...base,
             ...r,
-            chain_title: r.chain_title || base.chain_title,
-            cast_ids: base.cast_ids ?? r.cast_ids,
-            subtitle: r.subtitle || base.subtitle,
+            chain_title: r.chain_title || (samePair ? base.chain_title : ""),
+            cast_ids: samePair ? (r.cast_ids ?? base.cast_ids) : r.cast_ids,
+            subtitle: r.subtitle || (samePair ? base.subtitle : ""),
             difficulty: r.difficulty || base.difficulty,
             status: r.status ?? base.status ?? "scheduled",
           }

@@ -456,14 +456,20 @@ export async function upsertPeopleBatch(people: Person[]): Promise<void> {
   if (people.length === 0) return;
   const sb = getSupabaseAdmin();
   if (sb) {
-    const { error } = await sb.from("people").upsert(people, { onConflict: "id" });
+    const { error } = await sb
+      .from("people")
+      .upsert(people, { onConflict: "id", ignoreDuplicates: true });
     if (error) throw new Error(error.message);
     return;
   }
 
   const store = readLocalStore();
   const map = new Map(store.people.map((p) => [p.id, p]));
-  for (const person of people) map.set(person.id, person);
+  for (const person of people) {
+    if (!map.has(person.id)) {
+      map.set(person.id, person);
+    }
+  }
   store.people = Array.from(map.values());
   writeLocalStore(store);
 }
