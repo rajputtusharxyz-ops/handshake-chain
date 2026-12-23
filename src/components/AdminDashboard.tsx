@@ -32,7 +32,11 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { canonicalPairKey, findShortestPath } from "@/lib/graph";
+import {
+  canonicalPairKey,
+  findAllSimplePaths,
+  findShortestPath,
+} from "@/lib/graph";
 import {
   addDaysToDateString,
   getMondayOfWeek,
@@ -799,6 +803,22 @@ export function AdminDashboard() {
                         )
                       : null;
 
+                  const allPaths =
+                    slot.person_a &&
+                    slot.person_b &&
+                    slot.person_a !== slot.person_b
+                      ? findAllSimplePaths(
+                          slot.person_a,
+                          slot.person_b,
+                          data.links,
+                          {
+                            includeUnverified: !data.hideUnverified,
+                            maxDepth: 7,
+                            maxPaths: 25,
+                          }
+                        )
+                      : [];
+
                   const duplicateDates: string[] = [];
                   if (slot.person_a && slot.person_b) {
                     const pairKey = canonicalPairKey(
@@ -1008,17 +1028,23 @@ export function AdminDashboard() {
                         </div>
                       </div>
 
-                      {/* Shortest Chain Preview & Warnings (Admin-only Par visibility) */}
+                      {/* All Possible Solutions Preview in Increasing Order of Links */}
                       {hasPair && (
                         <div className="mt-2.5 space-y-1 text-xs">
-                          {pathRes ? (
-                            <div className="font-mono text-[11px] text-ink-muted">
-                              <strong className="text-[var(--reel)]">
-                                Par {pathRes.distance}:
-                              </strong>{" "}
-                              {pathRes.path
-                                .map((id) => peopleById.get(id)?.name ?? id)
-                                .join(" → ")}
+                          {allPaths.length > 0 ? (
+                            <div className="space-y-1 font-mono text-[11px] text-ink-muted">
+                              {allPaths.map((pItem, pIdx) => (
+                                <div key={`${slot.date}-sol-${pIdx}`}>
+                                  <strong className="text-[var(--reel)]">
+                                    {pIdx === 0
+                                      ? `Par ${pItem.distance}:`
+                                      : `${pItem.distance} links:`}
+                                  </strong>{" "}
+                                  {pItem.path
+                                    .map((id) => peopleById.get(id)?.name ?? id)
+                                    .join(" → ")}
+                                </div>
+                              ))}
                             </div>
                           ) : null}
 

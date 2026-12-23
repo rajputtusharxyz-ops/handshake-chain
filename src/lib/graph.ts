@@ -142,6 +142,55 @@ export function findShortestPath(
 }
 
 /**
+ * Finds all simple paths from `startId` to `targetId` in increasing order of link count
+ * using iterative deepening up to `maxDepth` (default 7) and `maxPaths` (default 25).
+ */
+export function findAllSimplePaths(
+  startId: string,
+  targetId: string,
+  links: LinkRecord[],
+  options: GraphOptions & { maxDepth?: number; maxPaths?: number } = {}
+): Array<{ path: string[]; distance: number }> {
+  if (startId === targetId) return [{ path: [startId], distance: 0 }];
+  const adj = buildAdjacency(links, options);
+  if (!adj.has(startId) || !adj.has(targetId)) return [];
+
+  const maxDepth = options.maxDepth ?? 7;
+  const maxPaths = options.maxPaths ?? 25;
+  const results: Array<{ path: string[]; distance: number }> = [];
+
+  for (let limit = 1; limit <= maxDepth && results.length < maxPaths; limit++) {
+    const visited = new Set<string>([startId]);
+    const currentPath: string[] = [startId];
+
+    const dfs = (node: string, depth: number) => {
+      if (results.length >= maxPaths) return;
+      if (depth === limit) {
+        if (node === targetId) {
+          results.push({ path: [...currentPath], distance: limit });
+        }
+        return;
+      }
+      for (const { neighborId } of adj.get(node) ?? []) {
+        if (visited.has(neighborId)) continue;
+        // Only visit targetId when we reach the exact depth limit
+        if (neighborId === targetId && depth + 1 < limit) continue;
+        visited.add(neighborId);
+        currentPath.push(neighborId);
+        dfs(neighborId, depth + 1);
+        currentPath.pop();
+        visited.delete(neighborId);
+        if (results.length >= maxPaths) return;
+      }
+    };
+
+    dfs(startId, 0);
+  }
+
+  return results;
+}
+
+/**
  * Computes all unordered pairs of people whose shortest path length lies in [minPar, maxPar].
  */
 export function findAllValidPairs(
