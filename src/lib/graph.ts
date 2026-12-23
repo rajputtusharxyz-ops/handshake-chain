@@ -324,7 +324,7 @@ function shuffleInPlace<T>(arr: T[]): T[] {
  * 1. Excludes all people already in `chainIds`.
  * 2. Always includes all correct next person(s) on a shortest path from `currentPersonId`
  *    to `targetPersonId` (recomputed over unused nodes so detours stay winnable).
- * 3. Adds up to 2 other people truly linked to `currentPersonId`.
+ * 3. Adds all other people truly linked to `currentPersonId` that fit within `maxCast`.
  * 4. Fills remaining slots with decoys from `people` NOT linked to `currentPersonId`.
  * 5. Shuffles the final list and strips all validity metadata.
  */
@@ -399,13 +399,11 @@ export function buildCastForNode(
     selectedSet.add(id);
   }
 
-  let extraLinkedAdded = 0;
   for (const id of otherLinkedIds) {
-    if (extraLinkedAdded >= 2 || selectedIds.length >= maxCast) break;
+    if (selectedIds.length >= maxCast) break;
     if (selectedSet.has(id)) continue;
     selectedIds.push(id);
     selectedSet.add(id);
-    extraLinkedAdded += 1;
   }
 
   const decoyPool = people

@@ -372,7 +372,7 @@ export function HandshakeGame({
   const hasProgress = Boolean(progress);
   const isCompleted = Boolean(progress?.completed);
   useEffect(() => {
-    if (!started || !hasProgress || isCompleted) return;
+    if (!started || revealCountdown !== null || !hasProgress || isCompleted) return;
     const id = setInterval(() => {
       if (typeof document !== "undefined" && document.visibilityState !== "visible") {
         return;
@@ -390,7 +390,7 @@ export function HandshakeGame({
       });
     }, 1000);
     return () => clearInterval(id);
-  }, [started, progress?.date, hasProgress, isCompleted]);
+  }, [started, revealCountdown, progress?.date, hasProgress, isCompleted]);
 
   const peopleById = useMemo(() => {
     const map = new Map<string, Person>();

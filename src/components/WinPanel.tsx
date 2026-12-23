@@ -133,10 +133,7 @@ export function WinPanel({
   const destinationLit = waveStep >= progress.chainIds.length - 1;
 
   const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ||
-    (typeof window !== "undefined"
-      ? window.location.origin
-      : "https://handshakechain.app");
+    process.env.NEXT_PUBLIC_SITE_URL || "https://handshakechain.vercel.app";
   const challengeUrl = `${siteUrl.replace(/\/$/, "")}/c?d=${encodeURIComponent(
     progress.date
   )}&s=${breakdown.score}`;
