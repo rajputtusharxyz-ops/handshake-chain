@@ -250,9 +250,6 @@ export function WinPanel({
             {displayScore}
             <span className="text-lg text-[var(--muted)]"> / 100</span>
           </h2>
-          <p className="text-right text-xs font-medium text-[var(--muted)]">
-            {completionMessage}
-          </p>
         </div>
 
         {/* Single chip row: time, links, and misses/undos only when > 0 */}
