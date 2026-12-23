@@ -36,8 +36,11 @@ export const metadata: Metadata = {
     title: "Handshake Chain",
   },
   icons: {
-    icon: "/icons/icon.svg",
-    apple: "/icons/icon-192.png",
+    icon: [
+      { url: "/icons/icon.svg?v=2", type: "image/svg+xml" },
+      { url: "/favicon.ico?v=2", sizes: "32x32" },
+    ],
+    apple: "/icons/icon-192.png?v=2",
   },
 };
 
