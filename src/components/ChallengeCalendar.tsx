@@ -119,13 +119,13 @@ export function ChallengeCalendar({
                   style={
                     isSolved
                       ? {
-                          backgroundColor: item.accentColor,
-                          color: item.accentFg,
-                          borderColor: item.accentColor,
+                          backgroundColor: "#EAB308",
+                          color: "#181410",
+                          borderColor: "#EAB308",
                         }
                       : item.isToday
                       ? {
-                          borderColor: item.accentColor,
+                          borderColor: "#EAB308",
                           color: "var(--foreground)",
                         }
                       : undefined
